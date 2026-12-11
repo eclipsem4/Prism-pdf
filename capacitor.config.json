@@ -1,0 +1,10 @@
+{
+  "appId": "com.prism.pdf",
+  "appName": "Prism PDF",
+  "webDir": "dist",
+  "backgroundColor": "#07090d",
+  "android": {
+    "allowMixedContent": false,
+    "backgroundColor": "#07090d"
+  }
+}
